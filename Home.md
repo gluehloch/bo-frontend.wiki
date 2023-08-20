@@ -19,6 +19,9 @@
 
 ## RELEASED
 
+### Release 1.6.0_beta1 | 16.08.2023 | betoffice-jweb: release/1.4.1-SNAPSHOT
+* Season/Group/Team management
+
 ### Release 1.5.5 | 07.01.2023 | betoffice-jweb: release/1.3.2
 * Strict null checkings
 
