@@ -4,7 +4,7 @@
 * Node: v20.10.0
 * npm: 10.2.3
 
-**WARNING**: Ubuntu 18.04.06 does not support a node installatin higher than v16.
+**WARNING**: Ubuntu 18.04.06 does not support a node installation higher than v16.
 
 ## UNDER CONSTRUCTION
 
