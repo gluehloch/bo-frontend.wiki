@@ -4,6 +4,8 @@
 * Node: v20.10.0
 * npm: 10.2.3
 
+**WARNING**: Ubuntu 18.04.06 does not support a node installatin higher than v16.
+
 ## UNDER CONSTRUCTION
 
 ### Release 1.x.y (betoffice-jweb: release/?.?.?)
