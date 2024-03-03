@@ -1,5 +1,9 @@
 # Release Overview
 
+## Build tools
+* Node: v20.10.0
+* npm: 10.2.3
+
 ## UNDER CONSTRUCTION
 
 ### Release 1.x.y (betoffice-jweb: release/?.?.?)
