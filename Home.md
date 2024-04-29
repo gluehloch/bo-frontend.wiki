@@ -25,6 +25,10 @@
 
 ## RELEASED
 
+### Release 1.6.0 | 29.04.2024 | betoffice-jweb: Tag v1.5.0
+* Migration auf 'Spring configuration with annotations'.
+* REST Backend kann als Spring-Boot Applikation gestartet werden. Sollte die Round-Trip Entwicklungszeiten minimieren.
+
 ### Release 1.6.0 | 22.12.203 | betoffice-jweb: Tag v1.4.1
 * CORS Problem gelöst: Alle Rest Endpunkte laufen unter der gleichen URL
 * Update auf Spring 6, Hibernate 6 und Java 21
